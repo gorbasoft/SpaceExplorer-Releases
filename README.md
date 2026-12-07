@@ -10,7 +10,7 @@ This repository holds releases only. The installer is attached to each release o
 > - **Not code-signed.** Windows SmartScreen will warn you when you run the installer. To go ahead, choose **More info**, then **Run anyway**.
 > - **Experimental.** Space Explorer is still under development. Expect rough edges and changes between versions.
 > - **No warranty. Use it at your own risk.** It can remove files when you ask it to; check what you choose before you confirm.
-> - **Not yet on the Microsoft Store.** A Store version is on its way. Until then, this page is the only place to get it.
+> - **Also in the Microsoft Store.** Search for *Gorbasoft Space Explorer*. The Store version can lag behind the releases here while each update is certified.
 >
 > Support: [info@gorbasoft.com](mailto:info@gorbasoft.com) · Website: <https://gorbasoft.com/space-explorer>
 
